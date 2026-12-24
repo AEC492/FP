@@ -1,0 +1,24 @@
+AEC 492 AR Kit - Course Use Licence
+
+Copyright (c) 2027 Dr. Salar Kamari, School of Construction and Design,
+The University of Southern Mississippi. All rights reserved.
+
+1. Who may use it. Students enrolled in AEC 492 (AI in Construction) at The University of Southern
+   Mississippi, and the course instructor, may use the AEC 492 AR Kit (the file aec492-ar-kit.js,
+   its textures and sky image, the tools make_poster.py and make_target.py, and the poster template
+   files, together "the Kit") for that course's assignments, while they take or teach the course.
+
+2. How it may be used. Your web page may load the Kit from the instructor's web address, as the
+   Kit's README shows. You may run the Kit's tools from the unzipped Kit folder, kept outside your
+   repository. Your own files (model, schedule, costs, material map, page) and the files the tools
+   make for you (poster, QR code, image target) stay yours.
+
+3. What is not allowed. You may not copy the Kit's code, textures or tools into your own repository
+   or any other place, change them, take them apart, publish them, sell them or use them for any
+   other course, project or business, unless the copyright holder agrees in writing.
+
+4. No warranty. The Kit is provided "as is", without warranty of any kind. The copyright holder is
+   not liable for any claim, damage or other liability arising from its use.
+
+The Kit includes third-party software and images under their own licences; see
+THIRD_PARTY_NOTICES.txt. Those licences apply to those parts, and nothing here limits them.

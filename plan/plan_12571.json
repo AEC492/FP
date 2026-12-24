@@ -1,0 +1,915 @@
+{
+  "plan_id": "12571",
+  "units": "feet",
+  "coordinates": "origin (0,0) at the lower-left corner of the house outline; +x east, +y north (up the drawing)",
+  "source": {
+    "dataset": "ResPlan",
+    "license": "MIT License",
+    "plan": "12571"
+  },
+  "summary": {
+    "outline_area_sf": 1376.7,
+    "room_area_sf": 1221.9,
+    "outline_size_ft": [
+      47.8125,
+      30.8333
+    ],
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "exterior_wall_thickness_ft": 0.7552,
+    "interior_wall_thickness_ft": 0.375,
+    "wall_types": {
+      "exterior": "2x4 wood stud wall + 1\" air space + brick veneer, 9-1/16\"",
+      "interior": "2x4 partition with 1/2\" gypsum board both sides, 4-1/2\""
+    }
+  },
+  "walls": [
+    {
+      "id": "WL01",
+      "start": [
+        0.3776,
+        30.4557
+      ],
+      "end": [
+        41.4974,
+        30.4557
+      ],
+      "thickness": 0.7552,
+      "exterior": true,
+      "length": 41.1198
+    },
+    {
+      "id": "WL02",
+      "start": [
+        41.4974,
+        14.0391
+      ],
+      "end": [
+        47.4349,
+        14.0391
+      ],
+      "thickness": 0.7552,
+      "exterior": true,
+      "length": 5.9375
+    },
+    {
+      "id": "WL03",
+      "start": [
+        0.3776,
+        0.3776
+      ],
+      "end": [
+        47.4349,
+        0.3776
+      ],
+      "thickness": 0.7552,
+      "exterior": true,
+      "length": 47.0573
+    },
+    {
+      "id": "WL04",
+      "start": [
+        0.3776,
+        0.3776
+      ],
+      "end": [
+        0.3776,
+        30.4557
+      ],
+      "thickness": 0.7552,
+      "exterior": true,
+      "length": 30.0781
+    },
+    {
+      "id": "WL05",
+      "start": [
+        41.4974,
+        14.0391
+      ],
+      "end": [
+        41.4974,
+        30.4557
+      ],
+      "thickness": 0.7552,
+      "exterior": true,
+      "length": 16.4166
+    },
+    {
+      "id": "WL06",
+      "start": [
+        47.4349,
+        0.3776
+      ],
+      "end": [
+        47.4349,
+        14.0391
+      ],
+      "thickness": 0.7552,
+      "exterior": true,
+      "length": 13.6615
+    },
+    {
+      "id": "WL07",
+      "start": [
+        0.3776,
+        21.375
+      ],
+      "end": [
+        13.75,
+        21.375
+      ],
+      "thickness": 0.375,
+      "exterior": false,
+      "length": 13.3724
+    },
+    {
+      "id": "WL08",
+      "start": [
+        27.3333,
+        21.375
+      ],
+      "end": [
+        41.4974,
+        21.375
+      ],
+      "thickness": 0.375,
+      "exterior": false,
+      "length": 14.1641
+    },
+    {
+      "id": "WL09",
+      "start": [
+        0.3776,
+        14.0391
+      ],
+      "end": [
+        13.75,
+        14.0391
+      ],
+      "thickness": 0.375,
+      "exterior": false,
+      "length": 13.3724
+    },
+    {
+      "id": "WL10",
+      "start": [
+        27.7083,
+        14.0391
+      ],
+      "end": [
+        41.4974,
+        14.0391
+      ],
+      "thickness": 0.375,
+      "exterior": false,
+      "length": 13.7891
+    },
+    {
+      "id": "WL11",
+      "start": [
+        9.4167,
+        14.0417
+      ],
+      "end": [
+        9.4167,
+        21.375
+      ],
+      "thickness": 0.375,
+      "exterior": false,
+      "length": 7.3333
+    },
+    {
+      "id": "WL12",
+      "start": [
+        13.75,
+        0.3776
+      ],
+      "end": [
+        13.75,
+        14.0417
+      ],
+      "thickness": 0.375,
+      "exterior": false,
+      "length": 13.6641
+    },
+    {
+      "id": "WL13",
+      "start": [
+        13.75,
+        21.375
+      ],
+      "end": [
+        13.75,
+        30.4557
+      ],
+      "thickness": 0.375,
+      "exterior": false,
+      "length": 9.0807
+    },
+    {
+      "id": "WL14",
+      "start": [
+        27.7083,
+        0.3776
+      ],
+      "end": [
+        27.7083,
+        14.0417
+      ],
+      "thickness": 0.375,
+      "exterior": false,
+      "length": 13.6641
+    },
+    {
+      "id": "WL15",
+      "start": [
+        32.1667,
+        14.0417
+      ],
+      "end": [
+        32.1667,
+        21.375
+      ],
+      "thickness": 0.375,
+      "exterior": false,
+      "length": 7.3333
+    }
+  ],
+  "doors": [
+    {
+      "is_entry": true,
+      "center": [
+        16.0376,
+        0.3776
+      ],
+      "measured_width_ft": 3,
+      "width_in": 36,
+      "height_in": 96,
+      "rooms": [
+        "R01",
+        "outside"
+      ],
+      "swing_into": "R01",
+      "mark": "D01",
+      "id": "D01",
+      "wall": "WL03",
+      "offset_ft": 15.66
+    },
+    {
+      "is_entry": false,
+      "center": [
+        11.5876,
+        21.375
+      ],
+      "measured_width_ft": 2.3333,
+      "width_in": 28,
+      "height_in": 96,
+      "rooms": [
+        "R07",
+        "R01"
+      ],
+      "swing_into": "R07",
+      "mark": "D02",
+      "id": "D02",
+      "wall": "WL07",
+      "offset_ft": 11.21
+    },
+    {
+      "is_entry": false,
+      "center": [
+        9.4167,
+        16.0857
+      ],
+      "measured_width_ft": 2.5,
+      "width_in": 30,
+      "height_in": 96,
+      "rooms": [
+        "R01",
+        "R06"
+      ],
+      "swing_into": "R06",
+      "mark": "D03",
+      "id": "D03",
+      "wall": "WL11",
+      "offset_ft": 2.044
+    },
+    {
+      "is_entry": false,
+      "center": [
+        11.5876,
+        14.0391
+      ],
+      "measured_width_ft": 2.6667,
+      "width_in": 32,
+      "height_in": 96,
+      "rooms": [
+        "R01",
+        "R04"
+      ],
+      "swing_into": "R04",
+      "mark": "D04",
+      "id": "D04",
+      "wall": "WL09",
+      "offset_ft": 11.21
+    },
+    {
+      "is_entry": false,
+      "center": [
+        29.7076,
+        14.0391
+      ],
+      "measured_width_ft": 2.6667,
+      "width_in": 32,
+      "height_in": 96,
+      "rooms": [
+        "R01",
+        "R03"
+      ],
+      "swing_into": "R03",
+      "mark": "D05",
+      "id": "D05",
+      "wall": "WL10",
+      "offset_ft": 1.9993
+    },
+    {
+      "is_entry": false,
+      "center": [
+        34.2076,
+        14.0391
+      ],
+      "measured_width_ft": 2.5,
+      "width_in": 30,
+      "height_in": 96,
+      "rooms": [
+        "R05",
+        "R03"
+      ],
+      "swing_into": "R05",
+      "mark": "D06",
+      "id": "D06",
+      "wall": "WL10",
+      "offset_ft": 6.4993
+    }
+  ],
+  "windows": [
+    {
+      "center": [
+        7.2476,
+        30.4557
+      ],
+      "measured_width_ft": 6,
+      "width_in": 72,
+      "height_in": 40,
+      "sill_in": 56,
+      "room": "R07",
+      "mark": "W01",
+      "id": "W01",
+      "wall": "WL01",
+      "offset_ft": 6.87
+    },
+    {
+      "center": [
+        20.9176,
+        30.4557
+      ],
+      "measured_width_ft": 6.5,
+      "width_in": 78,
+      "height_in": 70,
+      "sill_in": 26,
+      "room": "R01",
+      "mark": "W02",
+      "id": "W02",
+      "wall": "WL01",
+      "offset_ft": 20.54
+    },
+    {
+      "center": [
+        31.7876,
+        30.4557
+      ],
+      "measured_width_ft": 7.5,
+      "width_in": 90,
+      "height_in": 52,
+      "sill_in": 44,
+      "room": "R02",
+      "mark": "W03",
+      "id": "W03",
+      "wall": "WL01",
+      "offset_ft": 31.41
+    },
+    {
+      "center": [
+        0.3776,
+        18.6057
+      ],
+      "measured_width_ft": 3,
+      "width_in": 36,
+      "height_in": 40,
+      "sill_in": 56,
+      "room": "R06",
+      "mark": "W04",
+      "id": "W04",
+      "wall": "WL04",
+      "offset_ft": 18.2281
+    },
+    {
+      "center": [
+        41.4974,
+        18.6057
+      ],
+      "measured_width_ft": 3,
+      "width_in": 36,
+      "height_in": 40,
+      "sill_in": 56,
+      "room": "R05",
+      "mark": "W05",
+      "id": "W05",
+      "wall": "WL05",
+      "offset_ft": 4.5666
+    },
+    {
+      "center": [
+        0.3776,
+        7.1257
+      ],
+      "measured_width_ft": 6,
+      "width_in": 72,
+      "height_in": 64,
+      "sill_in": 32,
+      "room": "R04",
+      "mark": "W06",
+      "id": "W06",
+      "wall": "WL04",
+      "offset_ft": 6.7481
+    },
+    {
+      "center": [
+        7.2776,
+        0.3776
+      ],
+      "measured_width_ft": 5.5,
+      "width_in": 66,
+      "height_in": 64,
+      "sill_in": 32,
+      "room": "R04",
+      "mark": "W07",
+      "id": "W07",
+      "wall": "WL03",
+      "offset_ft": 6.9
+    },
+    {
+      "center": [
+        24.3776,
+        0.3776
+      ],
+      "measured_width_ft": 5.5,
+      "width_in": 66,
+      "height_in": 70,
+      "sill_in": 26,
+      "room": "R01",
+      "mark": "W08",
+      "id": "W08",
+      "wall": "WL03",
+      "offset_ft": 24
+    },
+    {
+      "center": [
+        37.5776,
+        0.3776
+      ],
+      "measured_width_ft": 5.5,
+      "width_in": 66,
+      "height_in": 64,
+      "sill_in": 32,
+      "room": "R03",
+      "mark": "W09",
+      "id": "W09",
+      "wall": "WL03",
+      "offset_ft": 37.2
+    }
+  ],
+  "rooms": [
+    {
+      "name": "Living Room",
+      "kind": "Living Room",
+      "color": "#F4DE9C",
+      "area_sf": 457.7,
+      "boundary": [
+        [
+          27.3227,
+          30.0781
+        ],
+        [
+          13.9375,
+          30.0781
+        ],
+        [
+          13.9375,
+          21.1875
+        ],
+        [
+          9.6042,
+          21.1875
+        ],
+        [
+          9.6042,
+          14.2266
+        ],
+        [
+          13.9375,
+          14.2266
+        ],
+        [
+          13.9375,
+          0.7552
+        ],
+        [
+          27.5208,
+          0.7552
+        ],
+        [
+          27.5208,
+          14.2266
+        ],
+        [
+          31.9792,
+          14.2266
+        ],
+        [
+          31.9792,
+          21.1875
+        ],
+        [
+          27.3227,
+          21.1875
+        ]
+      ],
+      "size": [
+        22.38,
+        29.32
+      ],
+      "id": "R01",
+      "number": "101"
+    },
+    {
+      "name": "Kitchen",
+      "kind": "Kitchen",
+      "color": "#F7BE9A",
+      "area_sf": 117.5,
+      "boundary": [
+        [
+          27.3227,
+          21.5625
+        ],
+        [
+          41.1198,
+          21.5625
+        ],
+        [
+          41.1198,
+          30.0781
+        ],
+        [
+          27.3227,
+          30.0781
+        ]
+      ],
+      "size": [
+        13.8,
+        8.52
+      ],
+      "id": "R02",
+      "number": "102"
+    },
+    {
+      "name": "Bedroom 1",
+      "kind": "Bedroom",
+      "color": "#B9D5F2",
+      "area_sf": 249.9,
+      "boundary": [
+        [
+          47.0573,
+          0.7552
+        ],
+        [
+          47.0573,
+          13.6615
+        ],
+        [
+          41.4974,
+          13.6615
+        ],
+        [
+          41.4974,
+          13.8516
+        ],
+        [
+          27.8958,
+          13.8516
+        ],
+        [
+          27.8958,
+          0.7552
+        ]
+      ],
+      "size": [
+        19.16,
+        13.1
+      ],
+      "id": "R03",
+      "number": "103"
+    },
+    {
+      "name": "Bedroom 2",
+      "kind": "Bedroom",
+      "color": "#B9D5F2",
+      "area_sf": 167.7,
+      "boundary": [
+        [
+          13.5625,
+          0.7552
+        ],
+        [
+          13.5625,
+          13.8516
+        ],
+        [
+          0.7552,
+          13.8516
+        ],
+        [
+          0.7552,
+          0.7552
+        ]
+      ],
+      "size": [
+        12.81,
+        13.1
+      ],
+      "id": "R04",
+      "number": "104"
+    },
+    {
+      "name": "Bathroom 1",
+      "kind": "Bathroom",
+      "color": "#AEE0D4",
+      "area_sf": 61,
+      "boundary": [
+        [
+          41.1198,
+          21.1875
+        ],
+        [
+          32.3542,
+          21.1875
+        ],
+        [
+          32.3542,
+          14.2266
+        ],
+        [
+          41.1198,
+          14.2266
+        ]
+      ],
+      "size": [
+        8.77,
+        6.96
+      ],
+      "id": "R05",
+      "number": "105"
+    },
+    {
+      "name": "Bathroom 2",
+      "kind": "Bathroom",
+      "color": "#AEE0D4",
+      "area_sf": 59,
+      "boundary": [
+        [
+          9.2292,
+          14.2266
+        ],
+        [
+          9.2292,
+          21.1875
+        ],
+        [
+          0.7552,
+          21.1875
+        ],
+        [
+          0.7552,
+          14.2266
+        ]
+      ],
+      "size": [
+        8.47,
+        6.96
+      ],
+      "id": "R06",
+      "number": "106"
+    },
+    {
+      "name": "Storage",
+      "kind": "Storage",
+      "color": "#D8CFEE",
+      "area_sf": 109.1,
+      "boundary": [
+        [
+          0.7552,
+          30.0781
+        ],
+        [
+          0.7552,
+          21.5625
+        ],
+        [
+          13.5625,
+          21.5625
+        ],
+        [
+          13.5625,
+          30.0781
+        ]
+      ],
+      "size": [
+        12.81,
+        8.52
+      ],
+      "id": "R07",
+      "number": "107"
+    }
+  ],
+  "open_passages": [
+    {
+      "rooms": [
+        "R01",
+        "R02"
+      ],
+      "line": [
+        [
+          27.322704166666668,
+          21.375004166666667
+        ],
+        [
+          27.322704166666668,
+          30.455704166666667
+        ]
+      ],
+      "id": "P01"
+    }
+  ],
+  "grids": [
+    {
+      "name": "1",
+      "start": [
+        0.3776,
+        37.3333
+      ],
+      "end": [
+        0.3776,
+        -1.5
+      ],
+      "on_walls": [
+        "WL04"
+      ]
+    },
+    {
+      "name": "2",
+      "start": [
+        13.75,
+        37.3333
+      ],
+      "end": [
+        13.75,
+        -1.5
+      ],
+      "on_walls": [
+        "WL12",
+        "WL13"
+      ]
+    },
+    {
+      "name": "3",
+      "start": [
+        27.7083,
+        37.3333
+      ],
+      "end": [
+        27.7083,
+        -1.5
+      ],
+      "on_walls": [
+        "WL14"
+      ]
+    },
+    {
+      "name": "4",
+      "start": [
+        41.4974,
+        37.3333
+      ],
+      "end": [
+        41.4974,
+        -1.5
+      ],
+      "on_walls": [
+        "WL05"
+      ]
+    },
+    {
+      "name": "5",
+      "start": [
+        47.4349,
+        37.3333
+      ],
+      "end": [
+        47.4349,
+        -1.5
+      ],
+      "on_walls": [
+        "WL06"
+      ]
+    },
+    {
+      "name": "A",
+      "start": [
+        -9,
+        30.4557
+      ],
+      "end": [
+        49.3125,
+        30.4557
+      ],
+      "on_walls": [
+        "WL01"
+      ]
+    },
+    {
+      "name": "B",
+      "start": [
+        -9,
+        21.375
+      ],
+      "end": [
+        49.3125,
+        21.375
+      ],
+      "on_walls": [
+        "WL07",
+        "WL08"
+      ]
+    },
+    {
+      "name": "C",
+      "start": [
+        -9,
+        14.0391
+      ],
+      "end": [
+        49.3125,
+        14.0391
+      ],
+      "on_walls": [
+        "WL02",
+        "WL09",
+        "WL10"
+      ]
+    },
+    {
+      "name": "D",
+      "start": [
+        -9,
+        0.3776
+      ],
+      "end": [
+        49.3125,
+        0.3776
+      ],
+      "on_walls": [
+        "WL03"
+      ]
+    }
+  ],
+  "drawing": {
+    "image": "plan_12571.png",
+    "dpi": 300,
+    "width_px": 3000,
+    "height_px": 2250,
+    "px_per_ft": 37.5,
+    "origin_px": [
+      725.6,
+      1599
+    ],
+    "content_px": [
+      298,
+      109,
+      2701,
+      1856
+    ],
+    "scale": "1/8\" = 1'-0\"",
+    "printed_width_in": 10,
+    "pixel_from_plan": "px = origin_px[0] + x * px_per_ft, py = origin_px[1] - y * px_per_ft (pixels from the image's top-left corner; plan +y is up the drawing)",
+    "content_note": "content_px = [left, top, right, bottom]: the house, its dimensions and grid bubbles, without the border and title strip (for posters that crop the drawing)"
+  }
+}

@@ -1,0 +1,53 @@
+AEC 492 AR Kit - Third-party notices
+
+The kit's own code is covered by LICENSE.txt. It uses, or loads at run time, the following parts,
+each under its own licence.
+
+1. Material photographs (tex/*.jpg, env.jpg)
+   Poly Haven (https://polyhaven.com) and ambientCG (https://ambientcg.com), CC0 1.0 Universal
+   (public domain dedication). Sets used: Bricks101, Bricks105, WoodFloor051, Carpet016,
+   Chipboard005, Metal032 (ambientCG); clean_asphalt, coated_pine, painted_plaster_wall,
+   concrete_floor_worn_001, white_stucco, oak_veneer_01 and the sky panorama
+   kloofendal_48d_partly_cloudy (Poly Haven).
+   Resized, cropped and colour-balanced for the kit.
+
+2. 8frame 1.5.0 (vendor/8frame-1.5.0.min.js): A-Frame for 8th Wall, which includes three.js.
+   A-Frame: Copyright (c) 2015-2024 A-Frame authors. MIT License.
+   three.js: Copyright (c) 2010-2024 three.js authors. MIT License.
+
+3. meshoptimizer decoder (vendor/meshopt_decoder.js)
+   Copyright (c) 2016-2024 Arseny Kapoulkine. MIT License.
+
+4. 8th Wall engine, landing page and XRExtras (loaded from cdn.jsdelivr.net in AR mode)
+   Copyright (c) Niantic Spatial, Inc. MIT License.
+
+5. Draco decoder (loaded from www.gstatic.com only for Draco-compressed models)
+   Copyright Google LLC. Apache License 2.0.
+
+6. Archivo typeface (fonts/archivo-roman.woff2, and tools/template/fonts/Archivo-*.ttf in the kit zip)
+   Copyright 2020 The Archivo Project Authors. SIL Open Font License 1.1.
+
+7. Poster template masthead (tools/template/usm-logo.png, tools/template/dark-texture.jpg in the kit zip)
+   The name and logo of The University of Southern Mississippi are marks of the University. They and
+   the masthead background are used for AEC 492 course posters only, and may not be reused elsewhere.
+
+MIT License (items 2, 3, 4)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction,
+including without limitation the rights to use, copy, modify, merge, publish, distribute,
+sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or
+substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT
+NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES
+OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+SIL Open Font License 1.1 (item 6): https://openfontlicense.org
+Apache License 2.0 (item 5): https://www.apache.org/licenses/LICENSE-2.0
+CC0 1.0 (item 1): https://creativecommons.org/publicdomain/zero/1.0/

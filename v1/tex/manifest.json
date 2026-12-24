@@ -1,0 +1,152 @@
+{
+ "brick_red": {
+  "what": "red clay face brick, running bond",
+  "size_m": [
+   1.6256,
+   1.6256
+  ],
+  "px": 1024,
+  "source": "https://ambientcg.com/view?id=Bricks101",
+  "author": "ambientCG (Lennart Demes)",
+  "license": "CC0 1.0",
+  "roughness_mean": 0.627
+ },
+ "brick_tan": {
+  "what": "buff clay face brick, running bond",
+  "size_m": [
+   2.032,
+   1.0837
+  ],
+  "px": 1024,
+  "source": "https://ambientcg.com/view?id=Bricks105",
+  "author": "ambientCG (Lennart Demes)",
+  "license": "CC0 1.0",
+  "roughness_mean": 0.595
+ },
+ "oak_floor": {
+  "what": "oak plank flooring, 3-1/4 in boards, satin finish",
+  "size_m": [
+   1.9812,
+   1.9812
+  ],
+  "px": 1024,
+  "source": "https://ambientcg.com/view?id=WoodFloor051",
+  "author": "ambientCG (Lennart Demes)",
+  "license": "CC0 1.0",
+  "roughness_mean": 0.352
+ },
+ "granule": {
+  "what": "mineral granule surface of asphalt shingles",
+  "size_m": [
+   0.35,
+   0.35
+  ],
+  "px": 512,
+  "source": "https://polyhaven.com/a/clean_asphalt",
+  "author": "Dimitrios Savva",
+  "license": "CC0 1.0",
+  "roughness_mean": 0.66
+ },
+ "carpet": {
+  "what": "cut-pile carpet",
+  "size_m": [
+   0.85,
+   0.85
+  ],
+  "px": 512,
+  "source": "https://ambientcg.com/view?id=Carpet016",
+  "author": "ambientCG (Lennart Demes)",
+  "license": "CC0 1.0",
+  "roughness_mean": 0.648
+ },
+ "osb": {
+  "what": "oriented strand board (OSB)",
+  "size_m": [
+   1.2192,
+   1.2192
+  ],
+  "px": 512,
+  "source": "https://ambientcg.com/view?id=Chipboard005",
+  "author": "ambientCG (Lennart Demes)",
+  "license": "CC0 1.0",
+  "roughness_mean": 0.798
+ },
+ "lumber": {
+  "what": "SPF framing lumber",
+  "size_m": [
+   0.74,
+   0.74
+  ],
+  "px": 512,
+  "source": "https://polyhaven.com/a/coated_pine",
+  "author": "Charlotte Baglioni, Rico Cilliers",
+  "license": "CC0 1.0",
+  "roughness_mean": 0.311
+ },
+ "gypsum": {
+  "what": "painted gypsum board, eggshell",
+  "size_m": [
+   2.0,
+   2.0
+  ],
+  "px": 512,
+  "source": "https://polyhaven.com/a/painted_plaster_wall",
+  "author": "Amal Kumar",
+  "license": "CC0 1.0",
+  "roughness_mean": 0.919
+ },
+ "concrete": {
+  "what": "steel-troweled concrete slab",
+  "size_m": [
+   3.0,
+   3.0
+  ],
+  "px": 1024,
+  "source": "https://polyhaven.com/a/concrete_floor_worn_001",
+  "author": "Dimitrios Savva, Rico Cilliers",
+  "license": "CC0 1.0",
+  "roughness_mean": 0.541
+ },
+ "stucco": {
+  "what": "stucco, sand finish",
+  "size_m": [
+   1.9981,
+   1.9981
+  ],
+  "px": 512,
+  "source": "https://polyhaven.com/a/white_stucco",
+  "author": "Amal Kumar",
+  "license": "CC0 1.0",
+  "roughness_mean": 0.881
+ },
+ "oak_veneer": {
+  "what": "oak veneer, clear finish",
+  "size_m": [
+   1.83,
+   1.83
+  ],
+  "px": 512,
+  "source": "https://polyhaven.com/a/oak_veneer_01",
+  "author": "Jenelle van Heerden",
+  "license": "CC0 1.0",
+  "roughness_mean": 0.53
+ },
+ "metal": {
+  "what": "coil-coated sheet metal",
+  "size_m": [
+   1.0,
+   1.0
+  ],
+  "px": 512,
+  "source": "https://ambientcg.com/view?id=Metal032",
+  "author": "ambientCG (Lennart Demes)",
+  "license": "CC0 1.0",
+  "roughness_mean": 0.408
+ },
+ "_env": {
+  "what": "sky panorama for image-based light",
+  "source": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy",
+  "author": "Greg Zaal",
+  "license": "CC0 1.0"
+ }
+}

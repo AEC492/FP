@@ -1,0 +1,39 @@
+{
+  "imagePath": "plan-target_luminance.png",
+  "metadata": null,
+  "name": "plan-target",
+  "type": "PLANAR",
+  "properties": {
+    "left": 0,
+    "top": 0,
+    "width": 2400,
+    "height": 3200,
+    "isRotated": false,
+    "originalWidth": 2400,
+    "originalHeight": 3200
+  },
+  "resources": {
+    "originalImage": "plan-target_drawing.jpg",
+    "croppedImage": null,
+    "thumbnailImage": "plan-target_thumbnail.png",
+    "luminanceImage": "plan-target_luminance.png"
+  },
+  "created": 1798132078853,
+  "updated": 1798132078853,
+  "aec492": {
+    "kit_format": "aec492-target-1",
+    "turned": "cw",
+    "drawing": "plan-target_drawing.jpg",
+    "drawing_px": [
+      3200,
+      2400
+    ],
+    "source": "poster.png",
+    "printed_width_in": 10.667,
+    "px_per_ft": 40.0437,
+    "origin_px": [
+      548.6,
+      1993.32
+    ]
+  }
+}

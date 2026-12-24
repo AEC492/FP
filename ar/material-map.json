@@ -1,0 +1,55 @@
+{
+  "kit_format": "aec492-materials-1",
+  "materials": {
+    "Concrete, Cast-in-Place": {
+      "kit": "concrete-slab",
+      "reason": "4\" slab on grade"
+    },
+    "Glass": {
+      "kit": "glass-clear",
+      "reason": "clear insulated glass"
+    },
+    "Door - Frame": {
+      "kit": "trim-white",
+      "reason": "painted door jambs and casing"
+    },
+    "Door - Panel": {
+      "kit": "door-painted-white",
+      "reason": "painted panel doors"
+    },
+    "Brick, Common": {
+      "kit": "brick-black-white",
+      "reason": "brick chosen in the studio: white with black edges"
+    },
+    "Asphalt Shingle": {
+      "kit": "shingle-charcoal",
+      "reason": "roof chosen in the studio: charcoal"
+    },
+    "Vinyl, White": {
+      "kit": "frame-white",
+      "reason": "window frames chosen in the studio: white"
+    },
+    "Gypsum Board": {
+      "kit": "drywall-white",
+      "reason": "inside walls chosen in the studio: white"
+    },
+    "Oak Flooring": {
+      "kit": "oak-floor",
+      "reason": "wood floor chosen in the studio: natural oak"
+    },
+    "Porcelain Tile": {
+      "kit": "tile-porcelain-gray",
+      "reason": "kitchen tile chosen in the studio: light gray"
+    }
+  },
+  "elements": {
+    "312524": {
+      "Door - Panel": "door-red"
+    },
+    "312812": "tile-porcelain-white",
+    "312829": "tile-porcelain-white"
+  },
+  "notes": {
+    "no match": "none: every material in the model has a kit material"
+  }
+}

@@ -1,0 +1,468 @@
+{
+  "project": "Course house",
+  "start": "2027-03-01",
+  "calendar": "Mon-Fri, without the main U.S. holidays",
+  "activities": [
+    {
+      "id": "A010",
+      "name": "Permits and mobilization",
+      "trade": "General",
+      "start": "2027-03-01",
+      "finish": "2027-03-05",
+      "duration_days": 5,
+      "predecessors": [],
+      "critical": true,
+      "total_float_days": 0,
+      "elements": []
+    },
+    {
+      "id": "A020",
+      "name": "Site clearing and layout",
+      "trade": "Sitework",
+      "start": "2027-03-08",
+      "finish": "2027-03-09",
+      "duration_days": 2,
+      "predecessors": [
+        "A010"
+      ],
+      "critical": true,
+      "total_float_days": 0,
+      "elements": []
+    },
+    {
+      "id": "A030",
+      "name": "Excavation and grading",
+      "trade": "Sitework",
+      "start": "2027-03-10",
+      "finish": "2027-03-11",
+      "duration_days": 2,
+      "predecessors": [
+        "A020"
+      ],
+      "critical": true,
+      "total_float_days": 0,
+      "elements": []
+    },
+    {
+      "id": "A040",
+      "name": "Underground plumbing",
+      "trade": "Plumbing",
+      "start": "2027-03-12",
+      "finish": "2027-03-16",
+      "duration_days": 3,
+      "predecessors": [
+        "A030"
+      ],
+      "critical": true,
+      "total_float_days": 0,
+      "elements": []
+    },
+    {
+      "id": "A050",
+      "name": "Slab forms, vapor barrier and reinforcing",
+      "trade": "Concrete",
+      "start": "2027-03-17",
+      "finish": "2027-03-18",
+      "duration_days": 2,
+      "predecessors": [
+        "A040"
+      ],
+      "critical": true,
+      "total_float_days": 0,
+      "elements": []
+    },
+    {
+      "id": "A060",
+      "name": "Slab pour and cure",
+      "trade": "Concrete",
+      "start": "2027-03-19",
+      "finish": "2027-03-26",
+      "duration_days": 6,
+      "predecessors": [
+        "A050"
+      ],
+      "critical": true,
+      "total_float_days": 0,
+      "elements": [
+        "312407"
+      ]
+    },
+    {
+      "id": "A070",
+      "name": "Wall framing",
+      "trade": "Carpentry",
+      "start": "2027-03-29",
+      "finish": "2027-04-07",
+      "duration_days": 8,
+      "predecessors": [
+        "A060"
+      ],
+      "critical": true,
+      "total_float_days": 0,
+      "elements": [
+        "312415",
+        "312424",
+        "312434",
+        "312445",
+        "312452",
+        "312460",
+        "312659",
+        "312670",
+        "312677",
+        "312685",
+        "312694",
+        "312704",
+        "312715",
+        "312722",
+        "312730"
+      ]
+    },
+    {
+      "id": "A080",
+      "name": "Roof framing and sheathing",
+      "trade": "Carpentry",
+      "start": "2027-04-08",
+      "finish": "2027-04-14",
+      "duration_days": 5,
+      "predecessors": [
+        "A070"
+      ],
+      "critical": true,
+      "total_float_days": 0,
+      "elements": [
+        "312865"
+      ]
+    },
+    {
+      "id": "A090",
+      "name": "Windows and exterior doors",
+      "trade": "Carpentry",
+      "start": "2027-04-16",
+      "finish": "2027-04-20",
+      "duration_days": 3,
+      "predecessors": [
+        "A100"
+      ],
+      "critical": true,
+      "total_float_days": 0,
+      "elements": [
+        "312524",
+        "312580",
+        "312587",
+        "312595",
+        "312604",
+        "312614",
+        "312625",
+        "312632",
+        "312640",
+        "312649"
+      ]
+    },
+    {
+      "id": "A100",
+      "name": "House wrap",
+      "trade": "Carpentry",
+      "start": "2027-04-15",
+      "finish": "2027-04-15",
+      "duration_days": 1,
+      "predecessors": [
+        "A080"
+      ],
+      "critical": true,
+      "total_float_days": 0,
+      "elements": []
+    },
+    {
+      "id": "A110",
+      "name": "Roofing",
+      "trade": "Roofing",
+      "start": "2027-04-15",
+      "finish": "2027-04-16",
+      "duration_days": 2,
+      "predecessors": [
+        "A080"
+      ],
+      "critical": false,
+      "total_float_days": 2,
+      "elements": []
+    },
+    {
+      "id": "A120",
+      "name": "Rough plumbing",
+      "trade": "Plumbing",
+      "start": "2027-04-19",
+      "finish": "2027-04-21",
+      "duration_days": 3,
+      "predecessors": [
+        "A110"
+      ],
+      "critical": false,
+      "total_float_days": 3,
+      "elements": []
+    },
+    {
+      "id": "A130",
+      "name": "Rough electrical",
+      "trade": "Electrical",
+      "start": "2027-04-21",
+      "finish": "2027-04-26",
+      "duration_days": 4,
+      "predecessors": [
+        "A110",
+        "A090"
+      ],
+      "critical": true,
+      "total_float_days": 0,
+      "elements": []
+    },
+    {
+      "id": "A140",
+      "name": "Rough HVAC",
+      "trade": "HVAC",
+      "start": "2027-04-19",
+      "finish": "2027-04-22",
+      "duration_days": 4,
+      "predecessors": [
+        "A110"
+      ],
+      "critical": false,
+      "total_float_days": 2,
+      "elements": []
+    },
+    {
+      "id": "A150",
+      "name": "Rough-in inspection",
+      "trade": "General",
+      "start": "2027-04-27",
+      "finish": "2027-04-27",
+      "duration_days": 1,
+      "predecessors": [
+        "A120",
+        "A130",
+        "A140"
+      ],
+      "critical": true,
+      "total_float_days": 0,
+      "elements": []
+    },
+    {
+      "id": "A160",
+      "name": "Brick veneer",
+      "trade": "Masonry",
+      "start": "2027-04-21",
+      "finish": "2027-04-29",
+      "duration_days": 7,
+      "predecessors": [
+        "A090",
+        "A110"
+      ],
+      "critical": false,
+      "total_float_days": 19,
+      "elements": [
+        "312469",
+        "312479",
+        "312490",
+        "312497",
+        "312505",
+        "312514"
+      ]
+    },
+    {
+      "id": "A170",
+      "name": "Insulation",
+      "trade": "Insulation",
+      "start": "2027-04-28",
+      "finish": "2027-04-29",
+      "duration_days": 2,
+      "predecessors": [
+        "A150"
+      ],
+      "critical": true,
+      "total_float_days": 0,
+      "elements": []
+    },
+    {
+      "id": "A180",
+      "name": "Drywall hang",
+      "trade": "Drywall",
+      "start": "2027-04-30",
+      "finish": "2027-05-04",
+      "duration_days": 3,
+      "predecessors": [
+        "A170"
+      ],
+      "critical": true,
+      "total_float_days": 0,
+      "elements": [
+        "312749",
+        "312767",
+        "312784",
+        "312805",
+        "312820",
+        "312839",
+        "312857"
+      ]
+    },
+    {
+      "id": "A190",
+      "name": "Drywall tape and finish",
+      "trade": "Drywall",
+      "start": "2027-05-05",
+      "finish": "2027-05-12",
+      "duration_days": 6,
+      "predecessors": [
+        "A180"
+      ],
+      "critical": true,
+      "total_float_days": 0,
+      "elements": []
+    },
+    {
+      "id": "A200",
+      "name": "Interior paint",
+      "trade": "Painting",
+      "start": "2027-05-13",
+      "finish": "2027-05-19",
+      "duration_days": 5,
+      "predecessors": [
+        "A190"
+      ],
+      "critical": true,
+      "total_float_days": 0,
+      "elements": []
+    },
+    {
+      "id": "A210",
+      "name": "Interior doors and trim",
+      "trade": "Carpentry",
+      "start": "2027-06-07",
+      "finish": "2027-06-09",
+      "duration_days": 3,
+      "predecessors": [
+        "A230",
+        "A240"
+      ],
+      "critical": true,
+      "total_float_days": 0,
+      "elements": [
+        "312535",
+        "312542",
+        "312550",
+        "312559",
+        "312569"
+      ]
+    },
+    {
+      "id": "A220",
+      "name": "Cabinets and countertops",
+      "trade": "Carpentry",
+      "start": "2027-05-26",
+      "finish": "2027-06-01",
+      "duration_days": 4,
+      "predecessors": [
+        "A230"
+      ],
+      "critical": true,
+      "total_float_days": 0,
+      "elements": []
+    },
+    {
+      "id": "A230",
+      "name": "Tile flooring",
+      "trade": "Flooring",
+      "start": "2027-05-20",
+      "finish": "2027-05-25",
+      "duration_days": 4,
+      "predecessors": [
+        "A200"
+      ],
+      "critical": true,
+      "total_float_days": 0,
+      "elements": [
+        "312760",
+        "312812",
+        "312829"
+      ]
+    },
+    {
+      "id": "A240",
+      "name": "Wood flooring",
+      "trade": "Flooring",
+      "start": "2027-06-02",
+      "finish": "2027-06-04",
+      "duration_days": 3,
+      "predecessors": [
+        "A220",
+        "A270"
+      ],
+      "critical": true,
+      "total_float_days": 0,
+      "elements": [
+        "312739",
+        "312775",
+        "312794",
+        "312850"
+      ]
+    },
+    {
+      "id": "A250",
+      "name": "Plumbing fixtures",
+      "trade": "Plumbing",
+      "start": "2027-06-02",
+      "finish": "2027-06-04",
+      "duration_days": 3,
+      "predecessors": [
+        "A220"
+      ],
+      "critical": false,
+      "total_float_days": 3,
+      "elements": []
+    },
+    {
+      "id": "A260",
+      "name": "Electrical fixtures and devices",
+      "trade": "Electrical",
+      "start": "2027-06-02",
+      "finish": "2027-06-04",
+      "duration_days": 3,
+      "predecessors": [
+        "A220",
+        "A160"
+      ],
+      "critical": false,
+      "total_float_days": 3,
+      "elements": []
+    },
+    {
+      "id": "A270",
+      "name": "HVAC equipment and trim-out",
+      "trade": "HVAC",
+      "start": "2027-05-20",
+      "finish": "2027-05-24",
+      "duration_days": 3,
+      "predecessors": [
+        "A200",
+        "A160"
+      ],
+      "critical": false,
+      "total_float_days": 5,
+      "elements": []
+    },
+    {
+      "id": "A280",
+      "name": "Final clean, punch list and final inspection",
+      "trade": "General",
+      "start": "2027-06-10",
+      "finish": "2027-06-14",
+      "duration_days": 3,
+      "predecessors": [
+        "A210",
+        "A250",
+        "A260"
+      ],
+      "critical": true,
+      "total_float_days": 0,
+      "elements": []
+    }
+  ]
+}

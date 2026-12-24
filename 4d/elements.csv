@@ -1,0 +1,53 @@
+Element ID,Category,Type,Material
+312407,Floors,"Floor: Slab on Grade 4""","Concrete, Cast-in-Place"
+312415,Walls,Basic Wall: Exterior - 2x4 Wood Stud,Gypsum Board
+312424,Walls,Basic Wall: Exterior - 2x4 Wood Stud,Gypsum Board
+312434,Walls,Basic Wall: Exterior - 2x4 Wood Stud,Gypsum Board
+312445,Walls,Basic Wall: Exterior - 2x4 Wood Stud,Gypsum Board
+312452,Walls,Basic Wall: Exterior - 2x4 Wood Stud,Gypsum Board
+312460,Walls,Basic Wall: Exterior - 2x4 Wood Stud,Gypsum Board
+312469,Walls,Basic Wall: Exterior - Brick Veneer,"Brick, Common"
+312479,Walls,Basic Wall: Exterior - Brick Veneer,"Brick, Common"
+312490,Walls,Basic Wall: Exterior - Brick Veneer,"Brick, Common"
+312497,Walls,Basic Wall: Exterior - Brick Veneer,"Brick, Common"
+312505,Walls,Basic Wall: Exterior - Brick Veneer,"Brick, Common"
+312514,Walls,Basic Wall: Exterior - Brick Veneer,"Brick, Common"
+312524,Doors,Door: Exterior Panel,Door - Panel; Door - Frame
+312535,Doors,Door: Interior Panel,Door - Panel; Door - Frame
+312542,Doors,Door: Interior Panel,Door - Panel; Door - Frame
+312550,Doors,Door: Interior Panel,Door - Panel; Door - Frame
+312559,Doors,Door: Interior Panel,Door - Panel; Door - Frame
+312569,Doors,Door: Interior Panel,Door - Panel; Door - Frame
+312580,Windows,Window: Double Hung,"Vinyl, White; Glass"
+312587,Windows,Window: Double Hung,"Vinyl, White; Glass"
+312595,Windows,Window: Double Hung,"Vinyl, White; Glass"
+312604,Windows,Window: Double Hung,"Vinyl, White; Glass"
+312614,Windows,Window: Double Hung,"Vinyl, White; Glass"
+312625,Windows,Window: Double Hung,"Vinyl, White; Glass"
+312632,Windows,Window: Double Hung,"Vinyl, White; Glass"
+312640,Windows,Window: Double Hung,"Vinyl, White; Glass"
+312649,Windows,Window: Double Hung,"Vinyl, White; Glass"
+312659,Walls,Basic Wall: Interior - 2x4 Partition,Gypsum Board
+312670,Walls,Basic Wall: Interior - 2x4 Partition,Gypsum Board
+312677,Walls,Basic Wall: Interior - 2x4 Partition,Gypsum Board
+312685,Walls,Basic Wall: Interior - 2x4 Partition,Gypsum Board
+312694,Walls,Basic Wall: Interior - 2x4 Partition,Gypsum Board
+312704,Walls,Basic Wall: Interior - 2x4 Partition,Gypsum Board
+312715,Walls,Basic Wall: Interior - 2x4 Partition,Gypsum Board
+312722,Walls,Basic Wall: Interior - 2x4 Partition,Gypsum Board
+312730,Walls,Basic Wall: Interior - 2x4 Partition,Gypsum Board
+312739,Floors,"Floor: Oak Flooring 3/4""",Oak Flooring
+312749,Ceilings,"Compound Ceiling: 1/2"" Gypsum Board",Gypsum Board
+312760,Floors,Floor: Porcelain Tile,Porcelain Tile
+312767,Ceilings,"Compound Ceiling: 1/2"" Gypsum Board",Gypsum Board
+312775,Floors,"Floor: Oak Flooring 3/4""",Oak Flooring
+312784,Ceilings,"Compound Ceiling: 1/2"" Gypsum Board",Gypsum Board
+312794,Floors,"Floor: Oak Flooring 3/4""",Oak Flooring
+312805,Ceilings,"Compound Ceiling: 1/2"" Gypsum Board",Gypsum Board
+312812,Floors,Floor: Porcelain Tile,Porcelain Tile
+312820,Ceilings,"Compound Ceiling: 1/2"" Gypsum Board",Gypsum Board
+312829,Floors,Floor: Porcelain Tile,Porcelain Tile
+312839,Ceilings,"Compound Ceiling: 1/2"" Gypsum Board",Gypsum Board
+312850,Floors,"Floor: Oak Flooring 3/4""",Oak Flooring
+312857,Ceilings,"Compound Ceiling: 1/2"" Gypsum Board",Gypsum Board
+312865,Roofs,Basic Roof: Hip 6:12 Asphalt Shingle,Asphalt Shingle

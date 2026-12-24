@@ -1,0 +1,1001 @@
+{
+  "kit_format": "aec492-cost-1",
+  "currency": "USD",
+  "estimate_total": 207777.74,
+  "note": "Each activity is a national average price times 0.84 for the place, with 10% general conditions, 10% overhead and profit, and 5% contingency.",
+  "elements": {
+    "312407": {
+      "cost": 9184.76,
+      "name": "Slab on grade 4\"",
+      "category": "Floors",
+      "line": "03 30 00 Cast-in-place slab on grade, 4\""
+    },
+    "312415": {
+      "cost": 2466.8,
+      "name": "Exterior - 2x4 Wood Stud (South)",
+      "category": "Walls",
+      "line": "06 11 00 Wood framing, 2x4 walls"
+    },
+    "312424": {
+      "cost": 946.44,
+      "name": "Exterior - 2x4 Wood Stud (East)",
+      "category": "Walls",
+      "line": "06 11 00 Wood framing, 2x4 walls"
+    },
+    "312434": {
+      "cost": 411.81,
+      "name": "Exterior - 2x4 Wood Stud (North)",
+      "category": "Walls",
+      "line": "06 11 00 Wood framing, 2x4 walls"
+    },
+    "312445": {
+      "cost": 1069.25,
+      "name": "Exterior - 2x4 Wood Stud (East)",
+      "category": "Walls",
+      "line": "06 11 00 Wood framing, 2x4 walls"
+    },
+    "312452": {
+      "cost": 2223.76,
+      "name": "Exterior - 2x4 Wood Stud (North)",
+      "category": "Walls",
+      "line": "06 11 00 Wood framing, 2x4 walls"
+    },
+    "312460": {
+      "cost": 1793.75,
+      "name": "Exterior - 2x4 Wood Stud (West)",
+      "category": "Walls",
+      "line": "06 11 00 Wood framing, 2x4 walls"
+    },
+    "312469": {
+      "cost": 6206,
+      "name": "Exterior - Brick Veneer (South)",
+      "category": "Walls",
+      "line": "04 21 13 Brick veneer, modular"
+    },
+    "312479": {
+      "cost": 2462.2,
+      "name": "Exterior - Brick Veneer (East)",
+      "category": "Walls",
+      "line": "04 21 13 Brick veneer, modular"
+    },
+    "312490": {
+      "cost": 1014.05,
+      "name": "Exterior - Brick Veneer (North)",
+      "category": "Walls",
+      "line": "04 21 13 Brick veneer, modular"
+    },
+    "312497": {
+      "cost": 2632.96,
+      "name": "Exterior - Brick Veneer (East)",
+      "category": "Walls",
+      "line": "04 21 13 Brick veneer, modular"
+    },
+    "312505": {
+      "cost": 5607.53,
+      "name": "Exterior - Brick Veneer (North)",
+      "category": "Walls",
+      "line": "04 21 13 Brick veneer, modular"
+    },
+    "312514": {
+      "cost": 4548.64,
+      "name": "Exterior - Brick Veneer (West)",
+      "category": "Walls",
+      "line": "04 21 13 Brick veneer, modular"
+    },
+    "312524": {
+      "cost": 41.02,
+      "name": "Exterior door D01",
+      "category": "Doors",
+      "line": "08 50 00 Windows and exterior doors"
+    },
+    "312535": {
+      "cost": 693.69,
+      "name": "Interior door D02",
+      "category": "Doors",
+      "line": "08 14 00 Interior doors and trim"
+    },
+    "312542": {
+      "cost": 693.69,
+      "name": "Interior door D03",
+      "category": "Doors",
+      "line": "08 14 00 Interior doors and trim"
+    },
+    "312550": {
+      "cost": 693.69,
+      "name": "Interior door D04",
+      "category": "Doors",
+      "line": "08 14 00 Interior doors and trim"
+    },
+    "312559": {
+      "cost": 693.69,
+      "name": "Interior door D05",
+      "category": "Doors",
+      "line": "08 14 00 Interior doors and trim"
+    },
+    "312569": {
+      "cost": 693.71,
+      "name": "Interior door D06",
+      "category": "Doors",
+      "line": "08 14 00 Interior doors and trim"
+    },
+    "312580": {
+      "cost": 820.35,
+      "name": "Window W01",
+      "category": "Windows",
+      "line": "08 50 00 Windows and exterior doors"
+    },
+    "312587": {
+      "cost": 1555.25,
+      "name": "Window W02",
+      "category": "Windows",
+      "line": "08 50 00 Windows and exterior doors"
+    },
+    "312595": {
+      "cost": 1333.08,
+      "name": "Window W03",
+      "category": "Windows",
+      "line": "08 50 00 Windows and exterior doors"
+    },
+    "312604": {
+      "cost": 410.18,
+      "name": "Window W04",
+      "category": "Windows",
+      "line": "08 50 00 Windows and exterior doors"
+    },
+    "312614": {
+      "cost": 410.18,
+      "name": "Window W05",
+      "category": "Windows",
+      "line": "08 50 00 Windows and exterior doors"
+    },
+    "312625": {
+      "cost": 1312.57,
+      "name": "Window W06",
+      "category": "Windows",
+      "line": "08 50 00 Windows and exterior doors"
+    },
+    "312632": {
+      "cost": 1203.19,
+      "name": "Window W07",
+      "category": "Windows",
+      "line": "08 50 00 Windows and exterior doors"
+    },
+    "312640": {
+      "cost": 1315.98,
+      "name": "Window W08",
+      "category": "Windows",
+      "line": "08 50 00 Windows and exterior doors"
+    },
+    "312649": {
+      "cost": 1203.18,
+      "name": "Window W09",
+      "category": "Windows",
+      "line": "08 50 00 Windows and exterior doors"
+    },
+    "312659": {
+      "cost": 784.82,
+      "name": "Interior - 2x4 Partition WL07",
+      "category": "Walls",
+      "line": "06 11 00 Wood framing, 2x4 walls"
+    },
+    "312670": {
+      "cost": 956.19,
+      "name": "Interior - 2x4 Partition WL08",
+      "category": "Walls",
+      "line": "06 11 00 Wood framing, 2x4 walls"
+    },
+    "312677": {
+      "cost": 766.32,
+      "name": "Interior - 2x4 Partition WL09",
+      "category": "Walls",
+      "line": "06 11 00 Wood framing, 2x4 walls"
+    },
+    "312685": {
+      "cost": 656.51,
+      "name": "Interior - 2x4 Partition WL10",
+      "category": "Walls",
+      "line": "06 11 00 Wood framing, 2x4 walls"
+    },
+    "312694": {
+      "cost": 343.89,
+      "name": "Interior - 2x4 Partition WL11",
+      "category": "Walls",
+      "line": "06 11 00 Wood framing, 2x4 walls"
+    },
+    "312704": {
+      "cost": 908.51,
+      "name": "Interior - 2x4 Partition WL12",
+      "category": "Walls",
+      "line": "06 11 00 Wood framing, 2x4 walls"
+    },
+    "312715": {
+      "cost": 590.62,
+      "name": "Interior - 2x4 Partition WL13",
+      "category": "Walls",
+      "line": "06 11 00 Wood framing, 2x4 walls"
+    },
+    "312722": {
+      "cost": 908.51,
+      "name": "Interior - 2x4 Partition WL14",
+      "category": "Walls",
+      "line": "06 11 00 Wood framing, 2x4 walls"
+    },
+    "312730": {
+      "cost": 482.62,
+      "name": "Interior - 2x4 Partition WL15",
+      "category": "Walls",
+      "line": "06 11 00 Wood framing, 2x4 walls"
+    },
+    "312739": {
+      "cost": 5126.82,
+      "name": "Oak floor, Living Room",
+      "category": "Floors",
+      "line": "09 64 00 Oak flooring"
+    },
+    "312749": {
+      "cost": 635.01,
+      "name": "Ceiling, Living Room",
+      "category": "Ceilings",
+      "line": "09 29 00 Gypsum board, hang"
+    },
+    "312760": {
+      "cost": 1759.27,
+      "name": "Tile floor, Kitchen",
+      "category": "Floors",
+      "line": "09 30 13 Porcelain tile floor"
+    },
+    "312767": {
+      "cost": 163.02,
+      "name": "Ceiling, Kitchen",
+      "category": "Ceilings",
+      "line": "09 29 00 Gypsum board, hang"
+    },
+    "312775": {
+      "cost": 2799.19,
+      "name": "Oak floor, Bedroom 1",
+      "category": "Floors",
+      "line": "09 64 00 Oak flooring"
+    },
+    "312784": {
+      "cost": 346.71,
+      "name": "Ceiling, Bedroom 1",
+      "category": "Ceilings",
+      "line": "09 29 00 Gypsum board, hang"
+    },
+    "312794": {
+      "cost": 1878.45,
+      "name": "Oak floor, Bedroom 2",
+      "category": "Floors",
+      "line": "09 64 00 Oak flooring"
+    },
+    "312805": {
+      "cost": 232.67,
+      "name": "Ceiling, Bedroom 2",
+      "category": "Ceilings",
+      "line": "09 29 00 Gypsum board, hang"
+    },
+    "312812": {
+      "cost": 913.33,
+      "name": "Tile floor, Bathroom 1",
+      "category": "Floors",
+      "line": "09 30 13 Porcelain tile floor"
+    },
+    "312820": {
+      "cost": 84.63,
+      "name": "Ceiling, Bathroom 1",
+      "category": "Ceilings",
+      "line": "09 29 00 Gypsum board, hang"
+    },
+    "312829": {
+      "cost": 883.38,
+      "name": "Tile floor, Bathroom 2",
+      "category": "Floors",
+      "line": "09 30 13 Porcelain tile floor"
+    },
+    "312839": {
+      "cost": 81.86,
+      "name": "Ceiling, Bathroom 2",
+      "category": "Ceilings",
+      "line": "09 29 00 Gypsum board, hang"
+    },
+    "312850": {
+      "cost": 1222.06,
+      "name": "Oak floor, Storage",
+      "category": "Floors",
+      "line": "09 64 00 Oak flooring"
+    },
+    "312857": {
+      "cost": 151.35,
+      "name": "Ceiling, Storage",
+      "category": "Ceilings",
+      "line": "09 29 00 Gypsum board, hang"
+    },
+    "312865": {
+      "cost": 16446.39,
+      "name": "Hip roof 6:12",
+      "category": "Roofs",
+      "line": "06 17 53 Roof trusses and sheathing"
+    }
+  },
+  "tasks": {
+    "A010": {
+      "cost": 6613.03,
+      "elements_cost": 0,
+      "other_cost": 6613.03
+    },
+    "A020": {
+      "cost": 2204.34,
+      "elements_cost": 0,
+      "other_cost": 2204.34
+    },
+    "A030": {
+      "cost": 4041.3,
+      "elements_cost": 0,
+      "other_cost": 4041.3
+    },
+    "A040": {
+      "cost": 4802.49,
+      "elements_cost": 0,
+      "other_cost": 4802.49
+    },
+    "A050": {
+      "cost": 4021.28,
+      "elements_cost": 0,
+      "other_cost": 4021.28
+    },
+    "A060": {
+      "cost": 9184.76,
+      "elements_cost": 9184.76,
+      "other_cost": 0
+    },
+    "A070": {
+      "cost": 15309.8,
+      "elements_cost": 15309.8,
+      "other_cost": 0
+    },
+    "A080": {
+      "cost": 16446.39,
+      "elements_cost": 16446.39,
+      "other_cost": 0
+    },
+    "A090": {
+      "cost": 9604.98,
+      "elements_cost": 9604.98,
+      "other_cost": 0
+    },
+    "A100": {
+      "cost": 842.68,
+      "elements_cost": 0,
+      "other_cost": 842.68
+    },
+    "A110": {
+      "cost": 9190.63,
+      "elements_cost": 0,
+      "other_cost": 9190.63
+    },
+    "A120": {
+      "cost": 7683.98,
+      "elements_cost": 0,
+      "other_cost": 7683.98
+    },
+    "A130": {
+      "cost": 6980.42,
+      "elements_cost": 0,
+      "other_cost": 6980.42
+    },
+    "A140": {
+      "cost": 8817.37,
+      "elements_cost": 0,
+      "other_cost": 8817.37
+    },
+    "A150": {
+      "cost": 266.81,
+      "elements_cost": 0,
+      "other_cost": 266.81
+    },
+    "A160": {
+      "cost": 22471.38,
+      "elements_cost": 22471.38,
+      "other_cost": 0
+    },
+    "A170": {
+      "cost": 4280.83,
+      "elements_cost": 0,
+      "other_cost": 4280.83
+    },
+    "A180": {
+      "cost": 6037.9,
+      "elements_cost": 1695.25,
+      "other_cost": 4342.65
+    },
+    "A190": {
+      "cost": 5109,
+      "elements_cost": 0,
+      "other_cost": 5109
+    },
+    "A200": {
+      "cost": 5341.22,
+      "elements_cost": 0,
+      "other_cost": 5341.22
+    },
+    "A210": {
+      "cost": 3468.47,
+      "elements_cost": 3468.47,
+      "other_cost": 0
+    },
+    "A220": {
+      "cost": 16165.18,
+      "elements_cost": 0,
+      "other_cost": 16165.18
+    },
+    "A230": {
+      "cost": 3555.98,
+      "elements_cost": 3555.98,
+      "other_cost": 0
+    },
+    "A240": {
+      "cost": 11026.52,
+      "elements_cost": 11026.52,
+      "other_cost": 0
+    },
+    "A250": {
+      "cost": 7043.65,
+      "elements_cost": 0,
+      "other_cost": 7043.65
+    },
+    "A260": {
+      "cost": 4776.08,
+      "elements_cost": 0,
+      "other_cost": 4776.08
+    },
+    "A270": {
+      "cost": 9552.15,
+      "elements_cost": 0,
+      "other_cost": 9552.15
+    },
+    "A280": {
+      "cost": 2939.12,
+      "elements_cost": 0,
+      "other_cost": 2939.12
+    }
+  },
+  "daily": [
+    {
+      "date": "2027-03-01",
+      "spent": 1322.61,
+      "cumulative": 1322.61
+    },
+    {
+      "date": "2027-03-02",
+      "spent": 1322.61,
+      "cumulative": 2645.21
+    },
+    {
+      "date": "2027-03-03",
+      "spent": 1322.61,
+      "cumulative": 3967.82
+    },
+    {
+      "date": "2027-03-04",
+      "spent": 1322.61,
+      "cumulative": 5290.42
+    },
+    {
+      "date": "2027-03-05",
+      "spent": 1322.61,
+      "cumulative": 6613.03
+    },
+    {
+      "date": "2027-03-06",
+      "spent": 0,
+      "cumulative": 6613.03
+    },
+    {
+      "date": "2027-03-07",
+      "spent": 0,
+      "cumulative": 6613.03
+    },
+    {
+      "date": "2027-03-08",
+      "spent": 1102.17,
+      "cumulative": 7715.2
+    },
+    {
+      "date": "2027-03-09",
+      "spent": 1102.17,
+      "cumulative": 8817.37
+    },
+    {
+      "date": "2027-03-10",
+      "spent": 2020.65,
+      "cumulative": 10838.02
+    },
+    {
+      "date": "2027-03-11",
+      "spent": 2020.65,
+      "cumulative": 12858.67
+    },
+    {
+      "date": "2027-03-12",
+      "spent": 1600.83,
+      "cumulative": 14459.5
+    },
+    {
+      "date": "2027-03-13",
+      "spent": 0,
+      "cumulative": 14459.5
+    },
+    {
+      "date": "2027-03-14",
+      "spent": 0,
+      "cumulative": 14459.5
+    },
+    {
+      "date": "2027-03-15",
+      "spent": 1600.83,
+      "cumulative": 16060.33
+    },
+    {
+      "date": "2027-03-16",
+      "spent": 1600.83,
+      "cumulative": 17661.16
+    },
+    {
+      "date": "2027-03-17",
+      "spent": 2010.64,
+      "cumulative": 19671.8
+    },
+    {
+      "date": "2027-03-18",
+      "spent": 2010.64,
+      "cumulative": 21682.44
+    },
+    {
+      "date": "2027-03-19",
+      "spent": 1530.79,
+      "cumulative": 23213.23
+    },
+    {
+      "date": "2027-03-20",
+      "spent": 0,
+      "cumulative": 23213.23
+    },
+    {
+      "date": "2027-03-21",
+      "spent": 0,
+      "cumulative": 23213.23
+    },
+    {
+      "date": "2027-03-22",
+      "spent": 1530.79,
+      "cumulative": 24744.03
+    },
+    {
+      "date": "2027-03-23",
+      "spent": 1530.79,
+      "cumulative": 26274.82
+    },
+    {
+      "date": "2027-03-24",
+      "spent": 1530.79,
+      "cumulative": 27805.61
+    },
+    {
+      "date": "2027-03-25",
+      "spent": 1530.79,
+      "cumulative": 29336.41
+    },
+    {
+      "date": "2027-03-26",
+      "spent": 1530.79,
+      "cumulative": 30867.2
+    },
+    {
+      "date": "2027-03-27",
+      "spent": 0,
+      "cumulative": 30867.2
+    },
+    {
+      "date": "2027-03-28",
+      "spent": 0,
+      "cumulative": 30867.2
+    },
+    {
+      "date": "2027-03-29",
+      "spent": 1913.73,
+      "cumulative": 32780.93
+    },
+    {
+      "date": "2027-03-30",
+      "spent": 1913.73,
+      "cumulative": 34694.65
+    },
+    {
+      "date": "2027-03-31",
+      "spent": 1913.73,
+      "cumulative": 36608.38
+    },
+    {
+      "date": "2027-04-01",
+      "spent": 1913.73,
+      "cumulative": 38522.1
+    },
+    {
+      "date": "2027-04-02",
+      "spent": 1913.73,
+      "cumulative": 40435.82
+    },
+    {
+      "date": "2027-04-03",
+      "spent": 0,
+      "cumulative": 40435.82
+    },
+    {
+      "date": "2027-04-04",
+      "spent": 0,
+      "cumulative": 40435.82
+    },
+    {
+      "date": "2027-04-05",
+      "spent": 1913.73,
+      "cumulative": 42349.55
+    },
+    {
+      "date": "2027-04-06",
+      "spent": 1913.73,
+      "cumulative": 44263.27
+    },
+    {
+      "date": "2027-04-07",
+      "spent": 1913.73,
+      "cumulative": 46177
+    },
+    {
+      "date": "2027-04-08",
+      "spent": 3289.28,
+      "cumulative": 49466.28
+    },
+    {
+      "date": "2027-04-09",
+      "spent": 3289.28,
+      "cumulative": 52755.56
+    },
+    {
+      "date": "2027-04-10",
+      "spent": 0,
+      "cumulative": 52755.56
+    },
+    {
+      "date": "2027-04-11",
+      "spent": 0,
+      "cumulative": 52755.56
+    },
+    {
+      "date": "2027-04-12",
+      "spent": 3289.28,
+      "cumulative": 56044.83
+    },
+    {
+      "date": "2027-04-13",
+      "spent": 3289.28,
+      "cumulative": 59334.11
+    },
+    {
+      "date": "2027-04-14",
+      "spent": 3289.28,
+      "cumulative": 62623.39
+    },
+    {
+      "date": "2027-04-15",
+      "spent": 5438,
+      "cumulative": 68061.38
+    },
+    {
+      "date": "2027-04-16",
+      "spent": 7796.98,
+      "cumulative": 75858.36
+    },
+    {
+      "date": "2027-04-17",
+      "spent": 0,
+      "cumulative": 75858.36
+    },
+    {
+      "date": "2027-04-18",
+      "spent": 0,
+      "cumulative": 75858.36
+    },
+    {
+      "date": "2027-04-19",
+      "spent": 7967.33,
+      "cumulative": 83825.69
+    },
+    {
+      "date": "2027-04-20",
+      "spent": 7967.33,
+      "cumulative": 91793.02
+    },
+    {
+      "date": "2027-04-21",
+      "spent": 9720.97,
+      "cumulative": 101513.99
+    },
+    {
+      "date": "2027-04-22",
+      "spent": 7159.64,
+      "cumulative": 108673.63
+    },
+    {
+      "date": "2027-04-23",
+      "spent": 4955.3,
+      "cumulative": 113628.94
+    },
+    {
+      "date": "2027-04-24",
+      "spent": 0,
+      "cumulative": 113628.94
+    },
+    {
+      "date": "2027-04-25",
+      "spent": 0,
+      "cumulative": 113628.94
+    },
+    {
+      "date": "2027-04-26",
+      "spent": 4955.3,
+      "cumulative": 118584.24
+    },
+    {
+      "date": "2027-04-27",
+      "spent": 3477.01,
+      "cumulative": 122061.25
+    },
+    {
+      "date": "2027-04-28",
+      "spent": 5350.61,
+      "cumulative": 127411.86
+    },
+    {
+      "date": "2027-04-29",
+      "spent": 5350.61,
+      "cumulative": 132762.47
+    },
+    {
+      "date": "2027-04-30",
+      "spent": 2012.63,
+      "cumulative": 134775.1
+    },
+    {
+      "date": "2027-05-01",
+      "spent": 0,
+      "cumulative": 134775.1
+    },
+    {
+      "date": "2027-05-02",
+      "spent": 0,
+      "cumulative": 134775.1
+    },
+    {
+      "date": "2027-05-03",
+      "spent": 2012.63,
+      "cumulative": 136787.74
+    },
+    {
+      "date": "2027-05-04",
+      "spent": 2012.63,
+      "cumulative": 138800.37
+    },
+    {
+      "date": "2027-05-05",
+      "spent": 851.5,
+      "cumulative": 139651.87
+    },
+    {
+      "date": "2027-05-06",
+      "spent": 851.5,
+      "cumulative": 140503.37
+    },
+    {
+      "date": "2027-05-07",
+      "spent": 851.5,
+      "cumulative": 141354.87
+    },
+    {
+      "date": "2027-05-08",
+      "spent": 0,
+      "cumulative": 141354.87
+    },
+    {
+      "date": "2027-05-09",
+      "spent": 0,
+      "cumulative": 141354.87
+    },
+    {
+      "date": "2027-05-10",
+      "spent": 851.5,
+      "cumulative": 142206.37
+    },
+    {
+      "date": "2027-05-11",
+      "spent": 851.5,
+      "cumulative": 143057.87
+    },
+    {
+      "date": "2027-05-12",
+      "spent": 851.5,
+      "cumulative": 143909.37
+    },
+    {
+      "date": "2027-05-13",
+      "spent": 1068.24,
+      "cumulative": 144977.61
+    },
+    {
+      "date": "2027-05-14",
+      "spent": 1068.24,
+      "cumulative": 146045.86
+    },
+    {
+      "date": "2027-05-15",
+      "spent": 0,
+      "cumulative": 146045.86
+    },
+    {
+      "date": "2027-05-16",
+      "spent": 0,
+      "cumulative": 146045.86
+    },
+    {
+      "date": "2027-05-17",
+      "spent": 1068.24,
+      "cumulative": 147114.1
+    },
+    {
+      "date": "2027-05-18",
+      "spent": 1068.24,
+      "cumulative": 148182.35
+    },
+    {
+      "date": "2027-05-19",
+      "spent": 1068.24,
+      "cumulative": 149250.59
+    },
+    {
+      "date": "2027-05-20",
+      "spent": 4073.04,
+      "cumulative": 153323.64
+    },
+    {
+      "date": "2027-05-21",
+      "spent": 4073.04,
+      "cumulative": 157396.68
+    },
+    {
+      "date": "2027-05-22",
+      "spent": 0,
+      "cumulative": 157396.68
+    },
+    {
+      "date": "2027-05-23",
+      "spent": 0,
+      "cumulative": 157396.68
+    },
+    {
+      "date": "2027-05-24",
+      "spent": 4073.04,
+      "cumulative": 161469.73
+    },
+    {
+      "date": "2027-05-25",
+      "spent": 889,
+      "cumulative": 162358.72
+    },
+    {
+      "date": "2027-05-26",
+      "spent": 4041.3,
+      "cumulative": 166400.02
+    },
+    {
+      "date": "2027-05-27",
+      "spent": 4041.3,
+      "cumulative": 170441.31
+    },
+    {
+      "date": "2027-05-28",
+      "spent": 4041.3,
+      "cumulative": 174482.61
+    },
+    {
+      "date": "2027-05-29",
+      "spent": 0,
+      "cumulative": 174482.61
+    },
+    {
+      "date": "2027-05-30",
+      "spent": 0,
+      "cumulative": 174482.61
+    },
+    {
+      "date": "2027-05-31",
+      "spent": 0,
+      "cumulative": 174482.61
+    },
+    {
+      "date": "2027-06-01",
+      "spent": 4041.3,
+      "cumulative": 178523.9
+    },
+    {
+      "date": "2027-06-02",
+      "spent": 7615.42,
+      "cumulative": 186139.32
+    },
+    {
+      "date": "2027-06-03",
+      "spent": 7615.42,
+      "cumulative": 193754.73
+    },
+    {
+      "date": "2027-06-04",
+      "spent": 7615.42,
+      "cumulative": 201370.15
+    },
+    {
+      "date": "2027-06-05",
+      "spent": 0,
+      "cumulative": 201370.15
+    },
+    {
+      "date": "2027-06-06",
+      "spent": 0,
+      "cumulative": 201370.15
+    },
+    {
+      "date": "2027-06-07",
+      "spent": 1156.16,
+      "cumulative": 202526.31
+    },
+    {
+      "date": "2027-06-08",
+      "spent": 1156.16,
+      "cumulative": 203682.46
+    },
+    {
+      "date": "2027-06-09",
+      "spent": 1156.16,
+      "cumulative": 204838.62
+    },
+    {
+      "date": "2027-06-10",
+      "spent": 979.71,
+      "cumulative": 205818.33
+    },
+    {
+      "date": "2027-06-11",
+      "spent": 979.71,
+      "cumulative": 206798.03
+    },
+    {
+      "date": "2027-06-12",
+      "spent": 0,
+      "cumulative": 206798.03
+    },
+    {
+      "date": "2027-06-13",
+      "spent": 0,
+      "cumulative": 206798.03
+    },
+    {
+      "date": "2027-06-14",
+      "spent": 979.71,
+      "cumulative": 207777.74
+    }
+  ],
+  "check": {
+    "elements_sum": 92763.53,
+    "activity_costs_without_elements": 115014.21,
+    "sum": 207777.74,
+    "estimate_total": 207777.74,
+    "difference": 0
+  }
+}

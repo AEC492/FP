@@ -1,0 +1,38 @@
+{
+  "name": "AEC 492",
+  "plan": "plan_12571.json",
+  "url": "https://aec492.github.io/FP/ar/",
+  "sheet": "images/poster.png",
+  "sheet_px": [
+    3200,
+    2400
+  ],
+  "printed_width_in": 10.667,
+  "placement": {
+    "originPx": [
+      548.6,
+      1993.32
+    ],
+    "pxPerFt": 40.0437,
+    "rotationDeg": 0
+  },
+  "wall_check": {
+    "on_drawn_walls": 705,
+    "points": 705
+  },
+  "index_html": {
+    "target": {
+      "json": "target/plan-target.json",
+      "printedWidthIn": 10.667
+    },
+    "placement": {
+      "originPx": [
+        548.6,
+        1993.32
+      ],
+      "pxPerFt": 40.0437,
+      "rotationDeg": 0
+    },
+    "plan": "../plan/plan_12571.json"
+  }
+}
